@@ -1,0 +1,6 @@
+smooth 0.0 seed 0 | reached: 96.6 % | turn change: 0.487
+smooth 0.0 seed 1 | reached: 95.6 % | turn change: 0.441
+smooth 0.0 seed 2 | reached: 95.8 % | turn change: 0.468
+smooth 0.1 seed 0 | reached: 96.4 % | turn change: 0.21
+smooth 0.1 seed 1 | reached: 95.8 % | turn change: 0.189
+smooth 0.1 seed 2 | reached: 95.8 % | turn change: 0.197
