@@ -4,7 +4,7 @@ A learning project on reinforcement learning for ground robot navigation.
 
 ## Demo
 
-VIDEO_HERE
+rl-navigation.mp4
 
 ## Stages
 1. `1_grid_world`: Q-learning, DQN, sensor noise and safety shield
